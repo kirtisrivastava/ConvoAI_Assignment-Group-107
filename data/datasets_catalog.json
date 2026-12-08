@@ -1,0 +1,122 @@
+[
+  {
+    "dataset_id": "DS-001",
+    "title": "EyePACS Diabetic Retinopathy Detection Dataset",
+    "domain": "Medical Imaging",
+    "modality": "image",
+    "size_gb": 35.2,
+    "license": "CC-BY-NC",
+    "commercial_use": false,
+    "records": 88702,
+    "url": "https://www.kaggle.com/c/diabetic-retinopathy-detection",
+    "description": "High-resolution retinal fundus photographs graded into five stages of diabetic retinopathy severity for clinical ophthalmology AI models."
+  },
+  {
+    "dataset_id": "DS-002",
+    "title": "APTOS 2019 Blindness Detection Retinal Scans",
+    "domain": "Medical Imaging",
+    "modality": "image",
+    "size_gb": 9.8,
+    "license": "CC-BY",
+    "commercial_use": true,
+    "records": 5590,
+    "url": "https://www.kaggle.com/c/aptos2019-blindness-detection",
+    "description": "Retinal images collected from rural clinics using fundus photography to screen for diabetic retinopathy and preventable blindness."
+  },
+  {
+    "dataset_id": "DS-003",
+    "title": "IDRiD Indian Diabetic Retinopathy Image Dataset",
+    "domain": "Medical Imaging",
+    "modality": "image",
+    "size_gb": 4.1,
+    "license": "CC-BY",
+    "commercial_use": true,
+    "records": 516,
+    "url": "https://ieee-dataport.org/open-access/indian-diabetic-retinopathy-image-dataset-idrid",
+    "description": "Pixel-level annotated retinal fundus images with optic disc segmentation and diabetic retinopathy grading."
+  },
+  {
+    "dataset_id": "DS-004",
+    "title": "NOAA Global Historical Climatology Network Daily (GHCN-D)",
+    "domain": "Climate Science",
+    "modality": "tabular",
+    "size_gb": 12.4,
+    "license": "CC0",
+    "commercial_use": true,
+    "records": 120000000,
+    "url": "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily",
+    "description": "Daily land surface temperature, precipitation, and snowfall observations from over 100,000 weather stations worldwide in CSV/tabular format."
+  },
+  {
+    "dataset_id": "DS-005",
+    "title": "ERA5 Hourly Climate Reanalysis Subset",
+    "domain": "Climate Science",
+    "modality": "tabular",
+    "size_gb": 28.5,
+    "license": "CC-BY",
+    "commercial_use": true,
+    "records": 45000000,
+    "url": "https://cds.climate.copernicus.eu/",
+    "description": "Global atmospheric, land-surface, and ocean-wave climate time-series variables formatted for meteorological modeling."
+  },
+  {
+    "dataset_id": "DS-006",
+    "title": "arXiv Computer Science & Physics Abstracts Corpus",
+    "domain": "Natural Language Processing",
+    "modality": "text",
+    "size_gb": 3.6,
+    "license": "CC0",
+    "commercial_use": true,
+    "records": 2300000,
+    "url": "https://www.kaggle.com/datasets/Cornell-University/arxiv",
+    "description": "Scholarly article titles, abstracts, categories, and citation metadata for scientific NLP and literature discovery."
+  },
+  {
+    "dataset_id": "DS-007",
+    "title": "ESC-50 Environmental Audio Classification Dataset",
+    "domain": "Acoustics & Bioacoustics",
+    "modality": "audio",
+    "size_gb": 0.6,
+    "license": "CC-BY",
+    "commercial_use": true,
+    "records": 2000,
+    "url": "https://github.com/karolpiczak/ESC-50",
+    "description": "Labeled 5-second environmental audio recordings spanning animal sounds, natural soundscapes, and urban acoustics."
+  },
+  {
+    "dataset_id": "DS-008",
+    "title": "QM9 Quantum Chemistry Molecular Properties Dataset",
+    "domain": "Computational Chemistry",
+    "modality": "graph",
+    "size_gb": 1.2,
+    "license": "CC-BY",
+    "commercial_use": true,
+    "records": 133885,
+    "url": "https://quantum-machine.org/datasets/",
+    "description": "Geometric, energetic, electronic, and thermodynamic quantum properties computed via DFT for 134k small organic molecules."
+  },
+  {
+    "dataset_id": "DS-009",
+    "title": "MIMIC-CXR Chest Radiograph Imaging Archive",
+    "domain": "Medical Imaging",
+    "modality": "image",
+    "size_gb": 42.0,
+    "license": "PhysioNet-Restricted",
+    "commercial_use": false,
+    "records": 377110,
+    "url": "https://physionet.org/content/mimic-cxr/",
+    "description": "De-identified chest X-ray radiographs paired with semi-structured radiology reports for clinical diagnostics."
+  },
+  {
+    "dataset_id": "DS-010",
+    "title": "UCI Air Quality Multi-Sensor Time Series",
+    "domain": "Environmental Science",
+    "modality": "tabular",
+    "size_gb": 0.05,
+    "license": "CC-BY",
+    "commercial_use": true,
+    "records": 9358,
+    "url": "https://archive.ics.uci.edu/dataset/360/air+quality",
+    "description": "Hourly averaged chemical sensor responses and meteorological readings in CSV format for environmental pollution forecasting."
+  }
+]

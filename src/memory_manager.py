@@ -8,7 +8,10 @@ class SessionMemoryManager:
     L5 Conversational Memory Manager backed by SQLite.
     Persists active search topic, modality/size/license constraints,
     last retrieved dataset IDs, and conversation turn history.
+<<<<<<< HEAD
     
+=======
+>>>>>>> cd2c883e7e7c9ec32aca4779b5ab391c00c9f3cf
     """
 
     def __init__(self, db_path: str = "session_memory.db"):

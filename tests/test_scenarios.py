@@ -1,6 +1,6 @@
 import os
 import pytest
-from src.orchestrator import DatasetDiscoveryOrchestrator
+from orchestrator import DatasetDiscoveryOrchestrator
 
 
 @pytest.fixture

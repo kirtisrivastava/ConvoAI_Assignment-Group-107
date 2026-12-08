@@ -1,5 +1,5 @@
 import sys
-from src.orchestrator import DatasetDiscoveryOrchestrator
+from orchestrator import DatasetDiscoveryOrchestrator
 
 
 def run_cli():

@@ -1,7 +1,7 @@
 from typing import Dict, Any
-from src.memory_manager import SessionMemoryManager
-from src.retriever import SemanticDatasetRetriever
-from src.nlp_parser import InputValidatorAndParser
+from memory_manager import SessionMemoryManager
+from retriever import SemanticDatasetRetriever
+from nlp_parser import InputValidatorAndParser
 
 
 class DatasetDiscoveryOrchestrator:

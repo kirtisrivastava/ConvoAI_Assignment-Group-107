@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts (SQLite session memory, logs)
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
